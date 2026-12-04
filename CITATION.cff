@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the original October 6 technical note using the record below."
+title: "JCEE WorldLab public research"
+authors:
+  - name: "JCEE WorldLab"
+url: "https://github.com/jonchadbourne21-rgb/jcee-labs-charter"
+preferred-citation:
+  type: report
+  title: "When a Timeout Is Not a Failure: Authority, Evidence, and Recovery in Consequential AI Execution"
+  authors:
+    - given-names: "Jonathan"
+      family-names: "Chadbourne"
+  publisher:
+    name: "JCEE Labs"
+  number: "001"
+  version: "0.1.1"
+  date-released: 2026-10-06
+  year: 2026
+  month: 10
+  url: "https://github.com/jonchadbourne21-rgb/jcee-labs-charter/blob/3e79afad876e1b56bb81aced5dcd9ac23ec5b0d7/publications/technical-note-001/JCEE_Technical_Note_001_When_a_Timeout_Is_Not_a_Failure_v0.1.1.pdf"
